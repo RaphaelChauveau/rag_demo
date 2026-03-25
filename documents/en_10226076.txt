@@ -1,0 +1,106 @@
+How to Create a Google Listing from Partoo?
+Easily create and manage your Google listings from Partoo in just a few steps.
+1. Create a Partoo Listing for a New Business
+If your business does not yet have a Google listing, follow these steps to create one from Partoo:
+From the Partoo homepage, click on the
+"Create a location"
+button ;
+Select
+"Create manually"
+to start the listing creation process ;
+Indicate how your customers access your services. You will have the following options:
+Customers visit your physical location ;
+You travel to your customers ;
+You offer both options: in-store service and home service.
+⚠️ Only the first option is available on Partoo. If your business offers home services or visits clients, it is recommended to create your listing directly on
+Google Business Profile
+and then import it into Partoo. (See
+this article
+for more details)
+4. Enter your business details:
+Country
+Business name
+Main and additional categories
+Full address
+Place the marker on the map at your exact business location
+Click
+"Continue"
+5. Check if your business is already listed on Google.
+If your business
+already exists
+and appears in the suggested list,
+select it
+.
+If the listing belongs to another owner, you will be notified. To claim it, click
+"Request Access"
+to be redirected to the ownership request form. (See
+this article
+for more details)
+If your business
+does not exist yet
+, click
+"None of these"
+.
+6. Add additional information:
+Phone number and website ;
+Opening hours ;
+Business description (short and long).
+7. Assign your business to one or more Partoo groups.
+Your listing is now created on Partoo!
+🎉
+⚠️ If you do not want to create a Google listing linked to this business, click
+"Create only on Partoo"
+.
+If you do want to create a
+Google listing
+for this business, continue with the steps below.
+2. Create a Google Listing for the New Business
+Click on
+"Create my Google listing"
+;
+Select the Google account to link your listing to by clicking
+"Sign in with Google"
+, or click
+"Create an account"
+if you don’t have one yet ;
+⚠️ For businesses with more than 20 locations, make sure to use the Google account created by our team during onboarding with the email
+"
+xxx.referencement@gmail.com
+"
+.
+3. Select a
+Google Group
+to Associate with the Created Listing ;
+4. Click "
+Create my Google Listing
+" ;
+Your Google Business Profile has been successfully created! 🎉
+All that’s left is to verify it so it becomes visible on Google and your customers can find you.
+5. Click on
+“Verify now”
+and then
+“Continue”
+;
+6. Choose one of the verification methods offered by Google:
+Phone call ;
+Text message (SMS) ;
+Email ;
+Postcard ;
+Video recording or live video call.
+You can find a detailed explanation of the first four methods in
+this article
+, and the steps for video recording or live video call in
+this article
+.
+7. You will receive a notification as soon as your listing is active.
+✅
+Good to know:
+Once approved, the publication
+may take a few days
+to appear on Google.
+You can find all these steps in our
+walkthrough video
+.
+💡
+Pro Tips:
+Double-check all the information before submitting your listing to avoid errors and ensure that the address is complete and accurate to make it easier for customers to find your business on Google.

@@ -1,0 +1,16 @@
+What data protection data do I need to provide to set up the Messages?
+In order to fully configure the Messages, we need some information to comply with the General Data Protection Regulation (GDPR).
+You can provide us directly with
+the URL link to your own privacy policy.
+If you don't have one then you must provide us with some information.
+What information do we need to provide?
+Here is the list of information to share with us:
+Company name
+Head office address
+Postal code of the head office
+City of the head office
+SIRET number
+Full name of the personal data referent (DPO)
+The email address to be used by your customers/prospects to exercise their right to object or for any questions relating to the collection, access, rectification or processing of their personal data
+The postal address to be used by your customers/prospects to exercise their right to object or for any questions relating to the collection, access, rectification or processing of their personal data
+If you have any questions about data protection and the list of information to be provided to us, do not hesitate to contact your customer success or to contact us directly via the blue bubble at the bottom right of your screen.

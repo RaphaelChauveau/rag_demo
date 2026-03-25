@@ -1,0 +1,76 @@
+How to Use the Analytics Section?
+Understand your results and view your key data wherever you are!
+The Analytics section of the Partoo mobile app allows you to track and understand the local performance of your establishments at any time, directly from your smartphone.
+Thanks to its simple and visual interface, you can quickly access your main indicators for visibility and reputation to effectively manage your business.
+Easily Access Your Statistics
+From the Partoo mobile app
+:
+Tap the
+analytics
+tab in the main menu
+​
+Select the desidered
+analysis period
+​
+View your overall performance or by location
+​
+Discover your Key Indicators
+The data is grouped into
+three main pillars
+:
+Visibility
+Queries: number of times your locations were found on Google
+​
+Views: number of views on your location pages
+​
+Actions: number of interactions on your listings (calls, direction requests, website visits, etc.)
+​
+Reputation
+Number of reviews received
+​
+Average rating
+​
+Review response rate
+​
+Statistics related to review collection with the Review Booster product: number of SMS sent, number of clicks on the link, and number of QR codes scanned
+​​
+Messages
+Total number of conversations received
+​
+Average response time
+​
+Message volume by channel (Google, Facebook, Instagram, etc.)
+Understand Your Results
+Each metric includes an
+explanatory text
+to help you interpret your performance
+​
+Identify
+trends
+(increase, decrease, stability) over the selected period
+​
+Spot
+strengths
+and
+areas for improvement
+for your establishments
+​
+Access More Details on Desktop
+At the bottom of each page, a box allows you to
+access the desktop version
+to view:
+More detailed analyses
+​
+Internal performance rankings
+​
+Comparisons between locations
+​
+Why Use Analytics on Mobile?
+Be responsive:
+track your performance in real time, wherever you are
+​
+Save time:
+quickly access the essentials via a clear and intuitive interface
+​
+Manage your local performance:
+understand your results and adapt your actions directly from your mobile device

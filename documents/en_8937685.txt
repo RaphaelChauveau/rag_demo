@@ -1,0 +1,45 @@
+How to Manage Your Posts from the Partoo Mobile App?
+Manage your posts from your smartphone.
+You can now create, schedule and publish Google, Instagram & Facebook posts at the same time from the Partoo mobile app!
+What are Google Posts?
+Google Posts offer Google Business Profile owners the opportunity to share timely and relevant content, much like Facebook's "News Feed" for local pages. This feature allows businesses to announce special offers, promotions, upcoming events, or even important news directly on their Google Business Profile.
+Types of Google posts:
+"Offer" Posts:
+announce promotions with a title, dates and times, accompanied by a photo, description, promotional code, link, and usage conditions. These posts are prominently featured at the top of the business profile on Google and Maps, with a "View Offer" button to encourage action.
+"News" Posts:
+provide general information with a photo, description, and action button, ideal for promoting news.
+"Events" Posts:
+promote your events with a title, dates, times, photo, and action button. Some events may appear in the "Overview" tab for increased visibility.
+How to create a post?
+To create a post via the Partoo mobile app, follow these steps:
+Access the "Posts" tab
+: open the Partoo mobile app and select the "Posts" tab from the menu.
+Create a new post
+: tap the "+" icon to create a new post.
+Select the business
+: choose the points of sale where you want to publish your post.
+Select the plateforms:
+choose the platform(s) on which to publish your post.
+Choose the type of post:
+for Google posts, select the type of post you want to publish from the options "Offer," "News," or "Events".
+For Facebook and Instagram, only new updates are available.
+Add content:
+upload a relevant photo to accompany your post. Then add a title, description, and optionally a link to a webpage, your point of sale's phone number, or a promotional code depending on the selected post type on Google.
+Preview and publish:
+before publishing, you can preview your post to ensure everything is as expected. Then, publish it  or schedule it for a later date.
+How to publish a post template sent by your headquarters?
+Click on
+"Posts"
+at the bottom of your screen;
+Click on the
+"To Publish"
+filter at the top of your screen;
+Select the template you want to publish;
+Follow the same steps as creating a new post;
+You can choose which platforms to publish the post on. Depending on your permissions, you may also edit the image and content.
+Your post will then appear in the
+"Published"
+or
+"Scheduled"
+section, depending on whether you chose to publish immediately or schedule it for a later date.
+Please note that headquarters will set a publication window during which you are allowed to publish the template.

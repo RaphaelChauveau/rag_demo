@@ -1,0 +1,51 @@
+How to connect Apple Business Connect to Partoo?
+Discover how to connect your Business Connect account to Partoo to keep control over the data broadcasted
+What is Apple Business Connect?
+Apple Business Connect
+is a free tool that allows businesses of all sizes to claim their location cards and customize how key information appears to Apple users across various applications.
+Why connect Apple Business Connect to Partoo?
+Connecting your Apple Business Connect account allows you to:
+Create
+,
+manage
+, and
+update
+your location cards and business information across Apple apps (Maps, Siri, Wallet, etc.) via API directly from Partoo;
+Centralize
+all your platforms in one single interface;
+Keep control
+over the relevance and accuracy of your published information.
+Once the connection is established, Partoo publishes your data to Apple on your behalf. Apple then recognizes the location as belonging to you, the business. As a result, the information shared by Partoo is considered the
+source of truth
+, which helps improve accuracy.
+How to connect Apple Business Connect to Partoo?
+💡 Make sure you’ve registered your business on
+Apple Business Connect
+. You must create and
+verify your business
+by uploading an
+official document
+. This is a prerequisite before connecting your account to Partoo.
+​
+We recommend following the steps outlined in the
+Apple Business Connect User Guide
+.
+Log into your Partoo account and go to '
+Settings'
+> '
+Platforms'
+;
+In the left-hand menu, click on '
+Apple'
+;
+Then click '
+Add an account'
+;
+You’ll be redirected to your Business Connect account. Two options may appear:
+If you're already logged in, the connection will happen automatically
+If you're not logged in, click '
+Link my account'
+and enter your Business Connect credentials
+5. Once connected, a
+'Connected'
+status will appear in your interface. Your business locations will then be automatically created in Apple Business Connect using the information available in Partoo.

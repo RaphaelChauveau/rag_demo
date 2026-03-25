@@ -1,0 +1,44 @@
+How do I close or reopen an establishment on Partoo?
+Let your customers know that your establishment is closed via the Partoo interface
+N.B.:
+Only follow these steps if your establishment is closing
+permanently
+or for a
+long period
+of time; if it is only closing for a few days, it is better to state that this will be a
+one-off closure
+in the ‘
+Hours
+’ tab of the editing interface.
+How do I close an establishment on Partoo?
+Follow these steps to let people know that your establishment is closed:
+Go to the '
+Business
+' section (top left)
+Select the business you wish to edit
+Click on '
+Advanced settings
+' at the bottom of the page
+Confirm by entering the name of the facility, then click on '
+Close this business
+'
+How do I reopen an establishment on Partoo?
+To reopen an establishment that you have previously listed as closed:
+Go to the editing interface for your establishment
+You will then be redirected to the ‘
+Advanced Settings’
+tab
+Click on ‘
+Reopen this establishment
+’
+How do I view all closed establishments on Partoo?
+Closed establishments will appear on the ‘
+All my establishments’
+page with the statement that ‘
+This establishment is closed
+’.
+To filter your establishments according to their status (open or closed), go to the ‘
+All my establishments’
+page, click on the ‘
+Status’
+filter and select the corresponding status.

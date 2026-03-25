@@ -1,0 +1,68 @@
+How do I import photos into my business listing?
+Add your own photos to one or more of your businesses' listings.
+From the Partoo application, you can add photos to your business listings. This can be done one listing at a time, or simultaneously on the different listings of your businesses in just a few clicks.
+How do I add a photo to Partoo?
+You can add photos to your business' listing. On the '
+My business
+' page, 3 types of photos can be added:
+A main photo ;
+A logo;
+Additional photos of your business.
+Add a main photo
+From the '
+Businesses
+' tab, select the establishment from the list to which you wish to add a photo.
+At the very top of your businesses' page, click on '
+Add a main photo
+'.
+Add a photo by dragging it onto the add window. Imported photos must be in jpeg, jpg or png format (less than 10 Mb).
+Click on '
+Save
+' to confirm your choice.
+Add a logo
+Click on the logo bubble below your main photo.
+Add a photo by dragging a photo in jpeg, jpg or png format (less than 10 Mb).
+Click on '
+Save
+' to confirm your choice.
+Add additional photos
+Go to the '
+Introduce yourself
+' section.
+Click on '
+Add your first photos'
+.
+Add your photos.
+Before saving, you can also set certain photos as your main photo or logo.
+Click on the photo in question, then on the pencil icon.
+At the bottom right of the photo, click on either '
+Set as main photo
+' or '
+Set as logo
+'.
+Click on '
+Save
+'.
+How can I add photos to several of my establishments at the same time?
+From the '
+Businesses
+' tab, select the businesses to which you wish to add photos by ticking the boxes on the left. You can first use the '
+Groups
+' filters to select the businesses.
+A banner will then appear informing you of the number of listings selected. Click on '
+Select all'
+from the same banner, if you wish to select all your listings.
+💡Note also that a multiple selection box is available at the top left of the list of businesses, to select all your businesses.
+Once you've made your selection, click on '
+Modify
+', then on '
+Photos
+'.
+Add photos, then click on '
+Save
+'.
+Confirm your choice to add photos to the selected listings. The changes are now saved. Before saving your choice, you can also define the photos to be added as the main photo or logo.
+NB: If your establishments already have main photos or a logo, and you modify them, the old photos will be saved in the establishment's secondary photos.
+Click on '
+Save
+'.

@@ -1,0 +1,23 @@
+How do I manage my team's publishing rights?
+Partoo allows you to choose the information fields that local users (business managers and group managers) will be able to edit and to lock the others, so that you can, for example, entrust the updating of schedules to your teams but keep control of your categories, logos, websites.
+Which users can manage rights and who will be impacted?
+The administrators of an organisation can choose which fields users with lower rights (business managers or group managers) can edit.
+⚠️ It is possible to assign different rights depending on the role of the users in your team (business managers and group managers). The configuration of rights applies to all users with the same role in your team. ⚠️
+What are the roles of Partoo users?
+How do I define my team's publishing rights?
+Login to your Partoo account
+Click on the avatar button at the top right of the page
+Select '
+Settings'
+, then
+Team and Organisation,
+then click on
+Permissions
+.
+For each role of user, uncheck an entire section (contact details, schedules...) or click on
+See details
+and uncheck the specific fields (address, postcode, exceptional schedules...) that you want to block.
+Click on
+Save
+.
+Business managers and group managers will be able to see blocked fields, however, they will not be able to edit them.

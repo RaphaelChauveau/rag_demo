@@ -1,0 +1,21 @@
+How to install Partoo Chat on your Wordpress website?
+If you want to integrate Partoo Chat on your Wordpress website, you only need to follow the steps below with your Wordpress login credentials.
+1. Log in to your Wordpress account
+Use your username and password to log in.
+2. Click on Plugins in the left-hand menu
+3. Then click on Add
+4. Select Upload plugin
+5. Click on
+this link
+to access the website to download both the header and the footer
+Once you are on the website, you only need to click on
+Download
+. The file will be then downloaded to your computer.
+6. Select the file you just downloaded by clicking on Choose file, then click on Install now
+7. Next, click on Activate plugin
+8. Once the plugin is activated, click on Settings
+9. Select Header and Footer Scripts
+10. In the footer Script area, paste the script that Partoo sent you via email
+If you can't find the script, feel free to contact Partoo support through the blue chat bubble at the bottom right.
+11. Then click on Save settings
+If you encounter any difficulties while setting up the Partoo Chat on your website, feel free to contact your advisor or reach out to support via the blue chat bubble in the bottom right corner .

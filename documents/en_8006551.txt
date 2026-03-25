@@ -1,0 +1,136 @@
+How to use automatic replies to reply to reviews?
+An easy way to reply to customer reviews that don't include any comments
+Enable
+automatic replies to reviews
+to save time and improve your response rate. This feature replies automatically to customer reviews via an
+intelligent rotation system
+among different
+response templates
+.
+For an optimal customer experience, the automatic responses are sent
+randomly during the current or next opening slot
+, based on the business hours stored in the database. If no opening hours are provided, replies are sent by default from Monday to Saturday, between 9 a.m. and 8 p.m.
+The same response is never used twice in a row.
+From your settings, you have access to two different tabs dedicated to automatic replies: one for reviews without comments, and the other for those with comments. You can activate them separately according to your needs.
+⚠️ Please note that only reviews received after activating the feature will be automatically replied.
+How to activate automatic replies to reviews?
+Automatic replies to reviews without comments
+Please note: your business must be subscribed to the Review Management feature ✅
+Only administrators can activate this feature.
+Activate the feature from the review list:
+click on '
+Settings
+', represented by the ⚙️ icon at the top right  corner of your review page.
+Select "Auto replies", then " without comments"
+Select the
+entire organisation, some businesses or groups of businesses
+for which you wish to activate automatic response to reviews without comments.
+Choose the type of reviews to target
+: you can choose to automatically respond to positive, neutral, and/or negative reviews.
+Select the response templates to use
+: the reply template library includes new templates written by Partoo specifically for this use, as well as all reply templates created by your company (even those created before the launch of automatic response).
+Confirm
+.
+The automatic reply will be displayed as soon as the review is received, along with the scheduled sending time and the label  'Automatic Reply'.
+Automatic replies to reviews without comments with Review Management +
+Please note: your business must be subscribed to
+the Review Management
++
+feature ✅
+Only administrators can activate this feature.
+With
+Review Management +
+, you can configure
+multiple auto‑reply rules for reviews without comments
+by business or group of businesses.
+For example, you might tailor one auto‑reply for a specific geographic area and another for a particular type of location.
+Activate the feature from the review list:
+click on "
+Settings
+", represented by the ⚙️ icon at the top right of the review page.
+Select
+"Auto replies",
+then
+" without comments"
+Click
+"Create a new setting"
+.
+Specify whether the rule applies to a
+single business
+,
+a group
+of businesses, or
+your entire organisation
+.
+Select
+the review types
+for this setting: positive, negative, or neutral.
+Choose
+the reply templates
+that will be automatically used.
+Click "
+Save"
+.
+You can
+repeat these steps as many times as needed
+to create multiple rules tailored to your requirements.
+Automatic replies to reviews with comments
+Ask your account manager or customer support to activate the feature.
+From your account settings, go to
+'Reviews'
+, click on
+'Auto replies'
+and then select
+'With comments'
+.
+Select the businesses
+for which the feature must be enabled.
+Choose the type of reviews to target
+: you can choose to automatically reply to reviews with positive, neutral, and/or negative comments.
+Select the response templates to use:
+you cannot select response templates created by Partoo. You must create or select your own templates!
+Confirm
+.
+The automatic reply will be displayed as soon as the review is received, along with the scheduled sending time and the label 'Automatic Reply'.
+How to deactivate/reactivate automatic responses to reviews
+To deactivate automatic responses, follow these steps:
+Click on '
+Settings
+', represented by the ⚙️ icon at the top right of your review page.
+Click on '
+Auto replies'
+, then select
+'Without comments'
+or '
+With comments'
+Click on the green button at the top right to switch from 'Running' to 'Paused'.
+Confirm with 'Yes, I want to pause'.
+To reactivate automatic responses, follow these steps:
+Click on '
+Settings
+', represented by the ⚙️ icon right of your page reviews.
+Click on '
+Auto replies'
+, then select
+'Without comments'
+or '
+With comments'
+Click on the green button at the top right to switch from 'Paused' to 'Running'.
+Confirm with 'Yes, I want to activate'.
+Modify the settings (target and responses) if needed and save the changes.
+How to use my own reply templates for automatic responses
+The list of response templates to automatically reply to
+reviews without comments
+include:
+Templates created by Partoo specifically for this purpose.
+Your own reply templates.
+The list of response templates to automatically reply to
+reviews with comments
+include:
+Only your own reply templates
+To incorporate your own templates, you need to create them from your settings (following the steps described
+in this article
+) and then select them when activating automatic replies.
+Note
+: Only response templates that match the types of reviews you’ve chosen to target will be shown.
+For example, if you choose to target positive reviews, only templates designed for positive reviews will be available.

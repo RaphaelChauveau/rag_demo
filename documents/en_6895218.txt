@@ -1,0 +1,70 @@
+What is Partoo Chat?
+Turn your visitors into customers during and after their visit!
+Partoo Chat enables you to engage visitors from their very first visit and
+turn them into customers
+. It brings their preferred messaging channels — WhatsApp, Facebook Messenger and Live Chat — directly into a chat bubble on your website.
+What is the Impact of Partoo Chat?
+Here are the main benefits of Partoo Chat:
+Allow your customers to contact you via their favorite app:
+Partoo Chat integrates the messaging channels your customers use every day : WhatsApp and Facebook Messenger.
+Engage your visitors in real time on your website:
+Thanks to the Live Chat integrated into Partoo Chat, you can answer your customers’ urgent questions directly from your website.
+Stay in touch when visitors leave your website:
+The conversation can continue when the user has left your website, allowing you to convert customers after their visit.
+Centralize all your messaging channels on Partoo:
+Manage all your conversations from one place — whether they come from Live Chat, Facebook Messenger or WhatsApp.
+How to Set Up Partoo Chat
+Go to your Partoo account settings, then click on "Messages" followed by "
+Widget
+"
+Start by
+selecting the brand
+you want to connect to Partoo Chat.
+If you haven’t created a brand yet, you can do so here by clicking "
+create a brand
+." Enter your brand
+name
+and select the
+country
+.​
+💡
+The Partoo Chat must be linked to a brand.
+The
+brand
+serves as the showcase for all associated points of sale, rather than a specific local business.
+An organization can include multiple brands.
+E.g. Partoo is the brand / Partoo Liverpool is the local business of Liverpool.
+3. Choose the
+channels
+you want to integrate with Partoo Chat. (WhatsApp, Facebook Messenger, or Live Chat)
+4. Specify the website(s) where you want the Partoo Chat widget to appear. (The same Partoo Chat can be installed on multiple websites.)
+5. You have the option to
+customize
+the widget by choosing its
+avatar, color, icon, and welcome message
+.
+6. Click on
+Create
+Partoo Chat, then
+copy the script
+intended for your website.​
+Your
+Partoo Chat
+is now configured on Partoo and ready to be added to your website 🙌
+Watch a
+video illustrating these steps
+.
+How to Install Partoo Chat on My Website
+To install Partoo Chat on your website, you need to
+embed the copied script
+(snippet of code) into your website’s code. Various articles are available to guide you through the steps:
+How to install the Partoo Chat on my website Shopify ?
+How to install the Partoo Chat on my website Wordpress?
+How to install the Partoo Chat on my website WIX ?
+How to install the Partoo Chat on my website Prestashop ?
+How to install the Partoo Chat on my custom website ?
+Feel free to
+contact your advisor
+or use
+the chat bubble at the bottom right
+to set up Partoo Chat on your website.

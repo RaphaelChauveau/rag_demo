@@ -1,0 +1,29 @@
+How do you restore the connection between your Facebook pages and Partoo?
+Here are the steps to follow if you loose the connection between one of your Facebook pages and Partoo
+If you loose the connection between your Facebook pages and Partoo, please follow these steps :
+Go to your
+'Locations'
+page. A red banner will appear indicating that your Facebook connection is lost.
+​
+Click on the
+'Reconnect now'
+button on the red banner to restore your connection to Facebook.
+​
+A pop up will show up inviting you to link your Facebook account. Click on
+'Reconnect'
+again to connect your Facebook account to Partoo.
+​
+A new tab will open, choose whether to continue with your current account or select another one. Click on
+'Continue'
+to confirm your choice and follow the steps.
+​
+On this page, select the required permissions by choosing
+'Opt in to all current and future pages'.
+⚠️ This step is necessary if you want to manage your Facebook pages through Partoo.
+​
+Click on
+'Continue'
+, then on
+'Save'.
+Your Partoo account is now connected to your Facebook pages 🎉🎊
+If you have any questions, don't hesitate to click on the little blue bubble at the bottom right of the page, or go directly to Partoo by clicking on the button below!

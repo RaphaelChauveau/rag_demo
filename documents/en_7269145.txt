@@ -1,0 +1,39 @@
+How to manage my opening hours from the mobile app?
+Add and edit your hours from your smartphone
+From the mobile app you can now manage your locations' hours (standard and specific).
+Add or edit opening hours:
+Go to the “Infos” tab of the application
+Select the location whose hours you want to manage
+Click on “Opening hours”
+Configure your standard opening hours and save
+Add or edit specific hours:
+Go to the '
+Infos
+' tab of the application.
+Select the location for which you want to add specific hours.
+Click on '
+Specific hours
+' and then on '
+Add
+'.
+For exceptional
+bank holiday
+schedules:
+Select one or more dates from the
+predefined list of bank holidays
+.
+Indicate whether the business will be closed or open.
+Add exceptional opening hours if it remains open.
+You can also add more
+exceptional opening times
+(holidays, etc.):
+Click on '
+Add your business hours for specific periods of time
+".
+Then enter a
+start
+and
+end date
+. If there is only one day in question, enter the same start and end dates and indicate whether the business will be open or closed.
+Indicate whether the business is open or closed.
+If you indicate that the business will be open, add the specific opening hours for that day afterwards. As with normal opening times, you can add several time slots as long as they do not overlap.

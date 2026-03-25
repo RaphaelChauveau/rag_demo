@@ -1,0 +1,39 @@
+How do I create a user on Partoo ?
+Invite as many users as you wish to manage your information on Partoo
+You can create users in just a few clicks directly from the Partoo application. Here's how to do it:
+Login to your Partoo account
+Click on the avatar button at the top right of the page
+Select '
+Settings'
+, then on
+Team and Organisation,
+Click on
+'Create a user'
+Enter the details of the user you wish to create
+Select the businesses that the user will be able to manage
+Associate the user with the group(s) that he/she will be able to manage
+Select '
+Send an e-mail invitation
+'
+Finalise by clicking on the '
+Create user
+' button
+The user will then receive an email inviting him/her to configure his/her password on Partoo.
+🚨 Please note that
+the invitation expires after 72 hours
+. Remember to check the spam folder if you don't receive the email 🚨
+On this page you can filter by :
+﻿﻿Status
+: Display users according to their status in the application (guest or activated);
+﻿﻿Role:
+Filter users by their role (administrator, group leader or manager);
+Assignment:
+Display users associated with a specific establishment.
+You can export your user reports:
+Click on the “
+Download data
+” button at the top right of the page.
+Enter the e-mail address to which you wish to receive the data.
+Click on “
+Receive document
+”.

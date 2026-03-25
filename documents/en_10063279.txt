@@ -1,0 +1,33 @@
+How to Install the Partoo Chat on my Website via Google Tag Manager?
+If you’d like to add the Partoo Chat to your website using Google Tag Manager, simply log in to your Google Tag Manager account and follow these steps:
+Create a New Tag
+On your GTM page, click on
+Tag > New > Tag Settings
+.
+Paste the Script Copied from Partoo
+In the
+Custom
+section, select
+Custom HTML
+.
+Then
+paste the Partoo Chat script
+into the HTML field.
+Set the Tag Trigger
+Click on
+Triggering
+.
+Choose the desired event, generally "
+All Pages - Page View
+" or "
+Page Load
+."
+Save
+Click on
+Save
+in the top right.
+Rename the tag
+, for example, "Partoo Chat."
+Click on Save.
+Partoo Chat is now available on your website. 🙌
+If you experience any issues setting up the Partoo Chat on your website, feel free to reach out to your advisor or support through the blue chat bubble at the bottom right.

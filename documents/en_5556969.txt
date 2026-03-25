@@ -1,0 +1,59 @@
+How to update my opening hours from the Partoo application?
+Update your opening hours on Partoo
+This article explains how to update your opening times via the Partoo application.
+If you manage multiple locations, you can also update your opening times via Excel file. In that case, please see
+this article
+.
+How do I update my opening hours from the Partoo application?
+Here are the steps to follow to edit your schedules via the editing interface from a computer:
+Once connected to Partoo, click on
+'Locations'
+, then choose the one you want to update from the list of establishments.
+Then click on the '
+Manage your opening hours
+' tab and update your opening hours. If you would like to notify your clients that your business is opened 24 hours a day, you should select 00:00 - 23.59.
+Click on '
+Save
+'.
+Your opening hours will then be updated on the
+platforms that work with Partoo
+.
+You can also add
+specific opening hours
+(for public holidays) and additional hours (for your specific services)
+In addition, you can update your hours from the mobile application, read
+this article
+to find out how.
+How can I update my opening hours on several businesses simultaneously on Partoo?
+Here are the steps to follow to edit your opening hours simultaneously for several businesses or all your businesses via the editing interface from a computer:
+Click on the ‘
+Businesses
+’ tab, then go to the list of businesses at the bottom of the page.
+Tick the different businesses you wish to update, or tick the box above the list of businesses to select them all.
+Click on ‘
+Modify
+’ to change the opening hours for the selected businesses.
+Select ‘
+Opening hours
+’ from the 3 options available, then click ‘
+Next
+’.
+Then select the days you wish to change. For each of these days you can indicate :
+opening times: you can apply several opening times by clicking on ‘+’. For example, if your business is open from 9am to 12pm and then from 2pm to 6pm, you can specify two time slots;
+that the business is closed: to do this, uncheck the ‘
+Open
+’ toggle;
+or open 24 hours a day: tick the ‘
+24/24h
+’ toggle.
+You can define a default slot so that you can simply apply the same opening hours on different days. Click on ‘⚙️
+Default slot’
+, enter the times and click on ‘
+Validate
+’. To apply this default slot, click on the icon representing a lightning bolt ⚡️.
+Click on ‘
+Save
+’.
+You can follow the same steps for
+exceptional hours.
+Should you have any questions, please click on the blue icon at the bottom right of your screen to get in contact with us.

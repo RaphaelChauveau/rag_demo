@@ -1,0 +1,17 @@
+How do I edit my user information on the mobile application?
+You can edit all your user account information (email, first name, last name, password, and language) from the Partoo mobile application.
+How do I edit my user information?
+Press the "⚙️" icon at the top right of the screen to access the settings
+Click on "Account"
+Edit the information of your choice
+Press "Save" to validate the changes
+How do I change my password?
+Press the wheel icon "⚙️" at the top right of the screen to access the settings
+Click on "Account"
+Click on "Change Password"
+Type in your current password
+Type in the new password you want (👀 be sure to take into account the password guidelines displayed above)
+Press "Confirm" to validate the new password
+Press "Save" to validate the changes
+👉
+Warning: all of this information is mandatory. You can therefore modify it but cannot delete it.

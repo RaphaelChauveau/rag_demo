@@ -1,0 +1,28 @@
+How to import my Google listing into Partoo?
+Automatically import all your listing(s)'s information
+Import your Google Business Profile listing or listings into Partoo to automatically retrieve all the information (photos, hours, address, etc.).
+Please note: in order to do it, you need to have an active Google listing. If not, do not hesitate to contact the support, who will be happy to help you create one.
+From the "
+Homepage
+" button on the left menu, you can import your Google listings. To do this, follow the steps below:
+Click on the "
+Create location
+" button at the top of the page
+You have two options: "
+Import from Google
+" or "
+Create manually
+". Select the "
+Import from Google
+" block on the left
+Select the record or records you wish to import into Partoo, then click "
+Import X listings
+".
+The selected listings are imported, and you will find them directly in the "
+Businesses
+" section.
+💡A shortcut "
+Create location
+" exists in the tab "
+Businesses
+" également dans l'onglet "Etablissements". Simply follow the same steps as above.

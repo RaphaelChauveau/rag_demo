@@ -1,0 +1,22 @@
+How to install Partoo Chat on your Shopify website?
+If you want to integrate Partoo Chat into your Shopify website, simply follow the steps below with your Shopify login credentials:
+1. Log in to
+your Shopify account
+.
+Use your username and password to log in.
+2. Click on "Online Store" in the left-hand menu.
+3. Click on "Themes" in the left-hand menu, then click on the "..." button on the right side of your current theme block.
+4. Click on "Edit code" from the dropdown menu.
+5. Click on "</> theme.liquid" in the left-hand menu under "Layout".
+6. Copy and paste the Partoo Chat script just above the <head> line.
+Add the script on a new empty line above
+<head>
+.
+Do not delete
+<head>
+or any other text.
+If there is no empty line above
+<head>
+, you can create one by placing your cursor where you want the line and pressing "Enter".
+7. Click "Save" 🙌
+If you encounter any difficulties while setting up Partoo Chat on your website, feel free to contact your advisor or support via the blue chat bubble at the bottom right,

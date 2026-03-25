@@ -1,0 +1,15 @@
+How to install Partoo Chat on a custom website?
+Before you start, check your website's CMS (Wordpress, WIX, or other). You can use tis
+website
+to help!
+If you have developed your own website, simply follow these steps:
+1. Copy the script
+Copy the script that Partoo sent you and paste it into the
+<body>
+section of your index.html. The Partoo Chat should automatically appear in the bottom right corner of your website.
+💡 If you can't find the
+<body>
+section, try checking in the pages, widgets, or the homepage footer.
+2. Verify that the Chat is functioning
+Once installed, test the chat by entering your phone number into the Partoo Chat and see if you receive a message in Partoo.
+If you experience any issues while installing the chat on your site, please contact us directly via the blue bubble in the bottom right corner or reach out to your account manager.

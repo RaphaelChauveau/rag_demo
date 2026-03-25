@@ -1,0 +1,82 @@
+What is the Review Booster?
+Encourage your customers to leave you a review on Google via text message invitations!
+The Review Booster is a tool that allows you to encourage satisfied customers to submit reviews on your Google listing via invitations sent by text message.
+How does it work?
+💻  From the desktop application:
+Go to the tab
+Conversations
+(💬 icon) and click on
+Send an invitatio
+n.
+Simply enter the customer's
+name
+and
+phone number
+on the Partoo interface and click on '
+Send invitation
+'.
+The customer instantly receives an SMS containing a link redirecting to the review interface. They can then submit a review in
+just 3 clicks
+from the moment they open the SMS!
+📱 From the mobile application:
+Go to the '
+Reviews
+' tab represented by the ⭐️ symbol
+At the bottom right, click on the blue bubble with the 🚀 symbol
+Select one of the 3 options for sending the collection link: SMS, QR code, share link.
+SMS
+:
+Select the recipient from your contact list or enter their phone number directly
+Select the business for which you wish to send the SMS and define your sender name
+Write your message, including the link for collecting the review
+Send the SMS
+QR code
+:
+Print, share or display the QR code on your screen
+Customer scans the QR code
+Share link
+:
+Share the collection link via the various options on your phone.
+4. Collect your reviews!
+What impact does the Review Booster have?
+The Review Booster enables you to take control of your e-reputation and make online reviews a tool that will help you stand out from your competitors:
+Increase the number and frequency of the reviews you receive
+: making it easier for your customers to submit reviews will significantly increase the number and frequency of the reviews you receive.
+Increase your average rating
+: target satisfied customers and drown out negative reviews with new positive ones.
+Improve the positioning
+of your Google Business Profile and make it appear in the
+Local Pack
+(the first three results on Maps)
+Broaden the lexical field
+of your reviews to appear in the first results for searches relating to your activity and containing adjectives that also feature in your reviews (‘best’, ‘efficient’, ‘friendly’, etc.)
+Once you have generated positive reviews, you will be able to answer and analyse them thanks to our tool of Review Management!
+To learn more about the Review Booster, please contact our support team by clicking on the blue bubble at the bottom right of the screen.
+Review Booster Analysis
+You can track your statistics related to the
+Review Booster
+only on the
+mobile app
+(for now).
+To do this:
+Go to the
+“Analytics”
+page, represented by the 📊icon at the top right of the screen
+Click on the
+“Review”
+tab
+At the bottom of the page, you will find the
+“Review Collection”
+section, which shows:
+The number of SMS messages sent
+The number of clicks on the SMS links
+The number of QR codes scanned
+Quota Review booster
+SMS invitation (manual)
+SMS invitation (API)
+Small & Medium Businesses
+50 Sms/ Month
+X
+Client Enterprise
+50 Sms/ Month
+100 Sms/ Month

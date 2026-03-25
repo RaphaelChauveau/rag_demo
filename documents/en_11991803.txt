@@ -1,0 +1,94 @@
+How to manage custom roles on Partoo?
+Control your team’s access by setting up custom roles.
+From Partoo, you can create custom roles tailored to your organisation’s needs, with over 100 available permissions to assign to each user.
+Custom roles offer
+great flexibility
+, allowing organisations to go beyond the default roles and define their own.
+This gives central teams
+granular control
+over local team permissions, with the ability to manage access both by role and at the individual user level.
+Roles are designed
+to scale easily
+, making it simple to manage access and permissions as your organisation grows.
+Who can manage custom roles?
+Only organisation administrators can create, edit, and delete these tailored roles.
+From the
+⚙️ Settings
+menu, go to the
+“Team and Organisation”
+page, then click on
+“Roles and Permissions”
+.
+Here, the default roles —
+Business Manager
+and
+Group Manager
+— are already available.
+Click on
+“Create Role”.
+Give the role a name and add a description in the
+“Description”
+field.
+Start configuring the role by selecting one of the available permission categories:
+Presence
+,
+Reviews
+,
+Messages
+, etc., depending on your subscribed products.
+For each category, tick the boxes for the permissions you want to grant. Unticked boxes mean the permission is not granted.
+Click
+“Set Selection”
+to confirm your choices.
+Once you’ve configured all relevant categories, click
+“Create Role”
+to finalise.
+How to Assign a Role to a User
+From the
+⚙️ Settings
+menu, go to the
+“Team and Organisation”
+page, then click on
+“Users”
+.
+You can then:
+a. Select an existing user and click
+“Edit Profile”
+, or
+b. Create a new user by clicking
+“Create User”.
+In the user profile, go to the
+“Role”
+section and click the dropdown menu.
+Select the role you want to assign from the list.
+Confirm by clicking
+“Save”
+or
+“Create User”
+.
+How to Edit or Delete a Custom Role
+Edit a Role
+From the
+“Roles and Permissions”
+page, click the
+three dots
+to the right of the role you want to edit
+Click
+“Edit”
+Make changes by adding or removing permissions
+Confirm by clicking
+“Create Role”
+Delete a Role
+From the
+“Roles and Permissions”
+page, click the
+three dots
+to the right of the role you want to delete.
+Click
+“Delete”.
+If there are users currently assigned to the role, a warning will appear. You’ll need to enter the name of the role to confirm the action and tick the checkbox next to the message:
+“Please enter the name of the role XXX below to confirm this action”.
+Then click
+“Confirm”.
+These users will no longer have a role assigned.
+Don’t hesitate to contact your account manager if you have any questions!

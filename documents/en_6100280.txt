@@ -1,0 +1,18 @@
+How do I connect my Facebook Messenger to my Partoo account?
+Activate this feature to receive your Facebook messages on Partoo
+You can link your Facebook Messenger account to Partoo in order to receive Facebook messages directly on the Messages interface of the Partoo app.
+To activate Messenger, you need to have the Messages product activated on your account and your Facebook account connected to Partoo. If this is not the case, contact your advisor or contact support via the blue bubble on the bottom right.
+To connect Facebook Messenger to Partoo, you just have to follow these steps:
+Log into your Partoo account
+Click on the message icon 💬 on the left menu
+Click on the Facebook Messenger logo on the top right of your screen. A new tab will open
+Click on
+Log into my account
+Enter your Facebook username and password or click on
+Log in as...
+Click on
+Let's go!
+If an error message pops up, please click on
+Contact support
+.
+Once you've followed these steps, your Messenger account will be successfully linked to Partoo and you will be able to receive and reply to Facebook messages.

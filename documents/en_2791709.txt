@@ -1,0 +1,109 @@
+All you need to know about Google Business Profile photos
+Why should I add photos to my Google My Business listing? What is the best format? Who can add photos?
+Why is it essential to have photos on my Google Business Profile listing?
+There are many reasons for adding photos to your Google Business Profile listing, but these are the top three:
+The more complete a listing is, the more prominently it will feature in search engine results
+, as Google favours complete and regularly updated records. Having photos will help you appear higher in the listings than competitors who don't have any.
+Better engagement
+: listings with recent and varied photos generate more engagement from users (42% of route requests and 35% of clicks to their website).
+A
+better representation of your company
+and its development. You retain control of your brand image and broadcast an up-to-date image of your business.
+Adapt to seasonality
+for greater appeal and relevance.
+If you don't put any photos on your Google listing, Google will do it for you, so your establishment will be represented either by a
+Google Street View
+image or a
+photo added by an Internet user
+(as shown in the screenshot below).
+The
+click-through rate of listings with photos is 35% higher
+than those without photos
+What is the best format for importing photos into Google Business Profile?
+Photos must be in
+JPG
+or
+PNG
+format and must be between
+10KB
+and
+5MB
+in size.
+Profile picture
+This is the photo that appears when you
+reply to reviews
+Best format:
+250 x 250 pixels
+(minimum 120 x 120; maximum 5200 x 5300)
+Cover photo
+This is the photo you want to
+feature to represent your establishment
+Best format:
+720 x 720 pixels
+(minimum 480 x 270; maximum 2120 x 1192)
+Additional photos
+These are any other photos you add to your Google Business Profile listing
+Best format:
+720 x 720 pixels
+(minimum width 497 pixels; maximum 2048 x 2048)
+If your photos
+do not meet these requirements
+, Partoo will
+automatically resize
+them so that they can
+appear on Google
+.
+Which photo will appear first on my Google listing?
+The
+cover photo is not necessarily the first photo that will appear on your listing
+; it's just a recommendation you make to Google. The photo that will be featured is chosen by the browser based on various criteria, including the following:
+he size and quality of the image
+Interaction and popularity (clicks, likes, etc.)
+How accurately the image reflects the establishment it represents
+Who can add photos to a Google Business Profile listing?
+Any Internet user who has visited your establishment
+can subsequently add a photo to your listing, provided that it complies with the
+Google guidelines
+.
+Do intellectual property issues apply to Google Business Profile photos?
+Google My Business is bound by intellectual property laws.
+How do I delete a photo from Google Business Profile?
+Photos added via Partoo
+To delete a photo you have
+added via Partoo
+, simply
+delete it from your interface
+and it will be
+removed from your Google listing
+.
+Photos added via the Google Business Profile back office
+1.
+Log in
+to your Google Business Profile account
+2.    Click on ‘
+Photos
+’ in the menu
+3.    Click on the photo you want to delete
+4.    Click on the
+bin
+icon in the top right-hand corner
+Photos added by Internet users
+It is not possible to delete a photo that has been added by an Internet user unless it goes against
+Google's guidelines
+. These can be found in the Google Help Center under Prohibited and Restricted Content and Format Specific Criteria.
+How do I add 360° photos or virtual tours?
+Virtual tours allow traders to showcase
+the inside of the establishment
+on Google Business Profile and Google Street View using
+360° photos
+.
+This type of tour will allow the Internet user to get a good feel for the establishment and imagine what it feels like being there, *as shown below*.
+Publishing this type of photo on Google Business Profile requires certain
+equipment
+and
+expertise
+, meaning that it is preferable to use a company
+specialising in Google Street View
+to provide this service. Partoo has various partners who can help with this. Please contact us using the chat feature in the bottom right-hand corner and we will put you in touch!
+If you need advice on managing your Google Business Profile listings or on the online visibility of your points of sale in general, click on the button below!
+What is the Presence Management ?

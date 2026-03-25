@@ -1,0 +1,67 @@
+How to appear and edit information on Waze:
+Publish local information about your establishment on the Waze community GPS without using Waze Map Editor!
+General information:
+Site type:
+Indirect publication GPS
+Users worldwide:
+120 million
+, including 14 million in France
+Domain authority score
+:
+91/100
+What is Waze?
+Waze is a GPS launched in 2006 that updates users’ routes in real-time to ensure the fastest route based on its community. Acquired by Google in 2013, Waze has since grown from 40 million
+to over 120 million users
+worldwide, including 14 million in France, its largest European market.
+How do I create an account on Waze Map Editor?
+If you want to edit information on Waze, the first step is to create an account. Follow the steps below:
+Download the Waze app on your mobile
+Click on ‘Start’
+Sign up with your Google Account or your e-mail address
+Confirm your registration
+Log into the
+Waze Map Editor
+in your browser
+How to create an establishment on Waze:
+First, complete your registration. If you want to edit or change your information on Waze, simply follow the steps below:
+Click on the ‘Place’ tab
+Select your field of activity (e.g. shopping and service)
+Fill in the fields on the left-hand side (address, establishment name, categories and description)
+Add any additional information you want to include (website url, phone number, attributes (services offered), opening hours, etc.) by clicking on the ‘More info’ tab
+Click on the ‘Save’ button in the top right-hand corner
+You can also create an establishment using the Waze app:
+Download the Waze app
+Click on the orange bubble to access the menu
+Then click on the ‘Location’ icon
+Take a photo of your establishment
+Add the name of your establishment
+Add the relevant categories
+Save your listing
+How to add services offered (attributes) on Waze:
+If you want to add services that you offer to your listing, you can only do so from your Waze Map Editor account.
+Sign in to your Waze Map editor account
+Enter the address of your establishment
+Select it directly on the map
+Click on the ‘More info’ tab in the menu on the left of the screen
+Then tick the services that your establishment offers
+Save your changes in the top right-hand corner of the page
+The services that Waze Editor allows you to list are as follows:
+Valet parking
+Drive-through
+Wi-Fi
+Accepts credit cards
+Reservations
+Outdoor seating
+Air-conditioning
+Customer parking
+Delivery
+Takeaway
+Wheelchair accessible
+Once you have completed these steps, your information will be visible in the app.
+If you want to add photos, the only way to do so is to take a photo of the location from within the Waze app itself. They cannot be added from the Waze Map Editor.
+How does Partoo help you attract more customers via Waze?
+Waze retrieves the information relating to your establishments directly from the Partoo database, making it both quicker and easier. Once your establishment is listed on Waze, app users will be able to find it, calculate how long it will take them to get there, and view the services offered, the phone number, the website and even the opening hours:
+What’s more, Waze users can add further information such as car parks in the area, the payment methods accepted and even photos. Waze also uses reviews posted on Foursquare and Google My Business to enrich its database, and users can share their routes, destinations and even locations via e-mail and SMS.
+Partoo ensures that your information is kept up to date on one of the most widely used GPSs in France!
+Partoo publishes your information on Waze using its free service.  Businesses can take out a subscription for clickable pins directly with the Waze teams.
+Did you find the answer to your question?

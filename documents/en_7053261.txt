@@ -1,0 +1,22 @@
+How to create reply templates for Messages from Partoo?
+Create your own response templates to reply to your messages on Partoo.
+You can create your own response templates adapted to your brand image to reply to your messages.
+You just have to follow these steps:
+Log into your Partoo account
+Click on the avatar button at the top right of the page
+Select '
+Settings'
+, then
+Messages,
+Click on
+Reply templates,
+then on
+Create a template
+Add a title to your template (ex: acknowledgement, opening hours, etc.)
+Write your template, you can add tags
+Click on
+Save
+That's it! You now have a new template available on Partoo. You can now reply quicker to your messages.
+If you want to learn more about how to use the reply templates ro reply to messages, read
+this article
+.

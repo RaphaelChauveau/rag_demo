@@ -1,0 +1,37 @@
+How to keep track of the broadcast of your information from the Partoo platform?
+Follow the broadcast of your information on third party websites from Partoo.
+The Presence Management Listing page allows Partoo users to follow in real time the broadcast of their business' data on Partoo’s publishers.
+To access the
+broadcast interface
+, click on "
+Locations
+" on the left menu, then click on button at the top right of the page.
+Diffusion status
+3 status are available for your listings:
+Updated
+: Businesses are correctly updated
+Pending
+: Modifications have been sent and are being processed by the third-party website
+To configure
+: Businesses require your intervention to finalize the broadcast (add an info, connect to an account…)
+Global data - upper part
+The upper part of the page displays the integration status of all of your businesses on all of Partoo’s diffusion sites.
+Detailed data - lower part
+The lower part of the page shows the details regarding the information integration status by platform.
+On each line sorted by website, you will find:
+The name of the platform,
+The information displayed on the platform (click on “?” of the corresponding line),
+The average delivery time,
+The number of businesses that are “Updated”, “Pending” or “To configure”
+Click on the respective publisher to have the details of establishments corresponding to each status. There are 3 options, to correct the information of the businesses that have not been updated :
+1 -
+Connection required:
+Represented by the message "Connect".
+In order to be able to update the information in your Google My Business and Facebook listings from the Partoo platform, it is necessary to link these listings to your Partoo account; we refer to it as the "Partner Connection".
+Option 1
+: the establishment's profile is not linked to Google or Facebook.
+2 - Configurations required by Partoo : Represented by the "?" sign.
+In this case, you don't have to do anything, the system requirements will be corrected within a week. If this is not the case, contact our team by clicking on the blue bubble at the bottom right.
+3 - Missing or erroneous information: Represented by the sign "🖊 ".
+This sign means that the information required to broadcast about the partner is missing or erroneous.
+If you have any questions, or you wish to know more about how to improve your online information, do not hesitate to contact us through the blue chat box on the bottom right of the screen.

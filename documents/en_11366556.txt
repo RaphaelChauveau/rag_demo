@@ -1,0 +1,157 @@
+How does the Review Management + plan work?
+In this article, we explain how the main features of the premium Review Management+ offer work.
+If you’ve subscribed to Review Management+, the premium version of Review Management, you have access to 5 AI-powered features designed to enhance your customer understanding, optimize your replies, and strengthen your online reputation.
+In this article, learn how to set up and use these features.
+1. Define automatic tagging
+AI
+automatically categorizes your reviews
+(by theme, sentiment, etc.) for deep analysis and a better understanding of your customers’ expectations—no manual intervention required.
+Go to
+Settings
+⚙️
+Open “
+Reviews
+,” then the “
+Tags
+” tab, and click “
+Auto Tags
+”
+Switch the automatic tagging feature from “Paused” to “
+Active
+”
+Select the tags
+you want to use:
+Predefined and recommended tags by Partoo (in blue):
+tested by our teams and automatically translated in the interface based on the user’s language.
+Custom tags (in orange):
+you can create tags tailored to your specific industry.
+If you choose to add your own tags, avoid using abbreviations or overly technical terms. Instead, opt for neutral, easy-to-understand language.
+Please note that custom tags are
+not translated automatically
+— you will need to enter them directly in the language you want all users to see.
+🆕
+Tags suggested by our AI agent Jim (in purple)
+: Up to 10 suggested tags, based on your last 1,000 reviews
+Set the
+maximum number of tags
+per review
+Click “
+Save
+.”
+2. Enable retroactive tagging
+Apply the AI‑driven tagging system to up to 24 months of past reviews, so you never lose insights from your historical data.
+Once your automatic tags are configured, here’s how to enable retroactive tagging:
+In Settings ⚙️, under the “Tags” tab, click “
+Retroactivity
+”
+Choose whether to
+keep or replace existing tags
+Click “
+Start Retroactive Tagging
+”
+Enter your email address and confirm
+The process can take up to 24 hours; you’ll be notified by email when it’s complete
+You may run retroactive tagging
+up to three times
+3. Customize your AI agent’s prompt
+With
+Review Management +
+, you can take it a step further by
+customizing your AI agent’s prompt
+so that it adopts your tone and communication style when responding to your customers.
+There is one prerequisite before proceeding with prompt customization:
+first use the AI suggestions for several weeks
+to identify areas for improvement
+Then if you want
+, contact your account manager
+to customize the prompt
+4. Set up auto‑responses for reviews without comments with Review Management +
+With Review Management +, you can set up multiple customized auto‑reply rules.
+For example, you can tailor one auto‑reply for a specific geographic area and another for a specific type of establishment.
+From the Reviews page, go to Settings ⚙️
+Click “
+Auto Replies
+,” then choose “
+Reviews without Comments
+”
+Click “
+Create New Rule
+”
+Specify whether the rule applies to
+a single establishment, a group of establishments, or the entire organization
+Select the review types (positive, negative, neutral) to which the rule applies
+Choose the reply templates to use automatically
+Click “Save”
+Repeat as needed
+to create multiple rules.
+5. Activate Qualitative Review Analysis
+With
+Review Management +
+, you have access to
+qualitative summaries
+of your reviews, written by our AI agent, categorized by themes and illustrated with customer verbatims.
+Configure the Analysis
+Before launching the analysis, please complete the following two steps:
+Activate automatic tag attribution
+Trigger retroactive tagging
+over the past 24 months
+Then, configure the analysis: Go to the
+"Settings"
+page, select
+"Statistics"
+, and choose how you want the global analysis to be performed:
+For the entire organization
+: the analysis will be conducted quarterly based on all reviews received across the organization.
+For all groups within a section
+: the analysis will be conducted quarterly using the reviews received for each group in the selected section.
+Next, choose the
+language for the analysis
+:
+If you selected an
+organization-wide analysis
+, it will be delivered in the default selected language.
+If you selected a
+group-level analysis
+, you can assign a different language for each group.
+Click
+"Save and launch analysis"
+, then click
+"Launch analysis"
+.
+The analysis will be available in a new page called
+"Qualitative Analysis"
+, within the
+"Statistics"
+section in Partoo.
+Explore the Analysis
+Use the selector to switch between a
+global analysis
+or a
+per-location analysis
+.
+If available, select the
+group or location
+from the list (by default, the first one is selected).
+Analysis period
+: choose the analysis date from the dropdown. The analysis will automatically cover the past
+3, 6, or 12 months
+, depending on the review volume.
+The analysis includes:
+3 strengths and 3 weaknesses
+(same as in the SWOT)
+A
+short summary per tag
+(max. 200 characters)
+The
+percentage of positive or negative reviews
+associated with each theme
+Clicking on a strength or weakness card scrolls down to a
+more detailed view
+, including relevant
+customer verbatims.
+6. Master the activation of Review Management+
+Review Management + is enabled for your entire organization;
+you cannot disable it for individual establishment.
+Premium features cannot be toggled on or off individually,
+but you simply choose not to configure any feature you do not wish to use.
+This article describes the core features of Review Management +, not every possible action available in the interface 🤓. If you need a feature not listed here, just ask us!

@@ -1,0 +1,37 @@
+Google bulk verification: what are the conditions and how does it work?
+Bulk verification enables networks with more than 10 points of sale to verify different listings at the same time. Moreover, the listings that are created or retrieved after the first verification, will be automatically verified.
+What are the conditions to obtain the bulk verification?
+Here is the list of criteria to be met in order to access group verification:
+The account must have
+more than 10 points of sale
+All the points of sale must have the
+same NAME, same category, and same website
+All the listings must have a
+telephone number
+and a
+store code
+All the listings of the brand
+(broadcasted on Google) must be in the same Google account
+The network (or the provider who makes the request) must be the
+main owner
+of the listings.
+If you are not eligible for a bulk verification, each of your listings will have to be validated manually. For more information, you can read
+this article
+.
+How to obtain the bulk verification?
+If the above conditions are met, you can apply for bulk verification.
+Here's how to proceed:
+1 - Access the
+Business Profile Manager
+2 - In the left-hand menu, click on "
+Verifications
+", on "
+Network
+", then on "
+Start
+"
+3 -
+Fill in the form
+with your informations
+Once you have submitted the form, you will receive a ticket number by email, which you should keep. Google will get back to you by email.
+A Google advisor will contact you two weeks after submitting the form to carry out any additional checks.

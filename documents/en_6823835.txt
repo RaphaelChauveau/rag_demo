@@ -1,0 +1,27 @@
+How to manage my photos from the mobile application?
+Add, edit and delete photos from your smartphone
+From the Partoo mobile application you can manage the photos published on your Google listings. Photos are an important criterion of choice for users, moreover they allow you to go up in the search results.
+Add new photos
+Click on the "Infos" tab on the app
+Select the location whose photos you want to manage
+Select "Photos of the location"
+Click on the blue button "+" at the bottom right of the screen
+Authorize the Partoo app to access all of the photos on your smartphone or just some of them
+📸 Add new photos from your smartphone camera
+Click on the camera icon at the top left of the screen
+Authorize the Partoo app to use your smartphone camera
+Take a photo by clicking on the round button at the bottom in the middle of the screen. You can activate/deactivate the flash by clicking on the flash icon on the left and change the camera (front or back) by clicking on the camera icon on the right
+Confirm the photo and add it to your listings by clicking on the blue arrow button
+📂 Add new photos from your smartphone gallery:
+Select the photo(s) you want to add
+If you only gave access to a selection of photos and the ones you want to add are not included, you can import them by clicking on "Manage" at the top right of the screen and then on "Select photos"
+Click on "Import X photos" to add the selected photos to your listings
+Set a logo and a main photo
+Click on the photo you want to set as logo or main photo
+Click on the "..." icon at the top right of the screen
+Select "Set as logo" or "Set as main photo"
+💡 If you set a new photo as logo, the old logo will be saved as an additional photo, because you can only have one logo. The same goes for the main photo.
+Delete photos
+Click on the photo you want to delete
+Click on the "..." icon at the top right of the screen
+Select "Delete"

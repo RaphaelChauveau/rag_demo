@@ -1,0 +1,49 @@
+How do I edit my business' data from the Partoo interface?
+Edit all the information about your establishments in just a few clicks.
+Presence Management allows you to manage and sync your businesses data on  Partoo's publishers (Google Business Profile, Facebook, Waze...).
+There are several ways to update your information on Partoo (excel file, API). We will show you here how to do this via the web application. Please note that you can also update your photos from the mobile application (more information in
+this article
+).
+To update your information in bulk via Excel file, please see
+this article
+.
+How do I edit the information of my businesses?
+1 - From the list of establishments, click on the business you wish to edit, or click on the magnifying glass at the top of the page to search and select it.
+2 - You are then redirected to the page where you can edit your information. This page presents all your information.
+Here is the list of fields contained in each tab:
+Section
+Fields
+Main information
+- Name of the business
+- Address
+- Cover photo
+- Logo
+Manage your opening hours
+- Regular opening hours
+- Specific hours
+- Additional hours
+Introduce yourself
+- Photos
+- Short description
+- Long description
+Describe your activity
+- Categories: main and additional categories
+- Attributes
+- Menu (available depending on the main category)
+Complete your profile
+- Contact information: phone number, email address, etc.
+- Links: website, social networks, etc.
+- Advanced settings: store code, SIRET, mark your business as permanently closed
+- Customized fields
+3 - To edit an information, click on the tab containing the required field, edit the information and click on the '
+Save
+' button at the top right of the page.
+💡 From your '
+Home
+' tab, let yourself be guided by shortcuts and daily tasks to perform in '
+To do today
+' to complete your Google listing.
+You can then follow your updates from the Partoo broadcast interface.
+Click
+her
+e to find out more!

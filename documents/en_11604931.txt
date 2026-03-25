@@ -1,0 +1,56 @@
+How to integrate booking links on your Google listing from Partoo?
+Learn how to integrate booking links on your Google listing
+❗️ A custom development is required to enable this feature. Feel free to contact your account manager for more information.
+Google allows businesses to add booking links to their local Business Profile through the
+“Reserve with Google”
+feature. This makes it easy for your customers and prospects to book services online—either via a general link or service-specific links.
+From the Partoo interface, you can integrate and update these links directly on your Business Profile.
+What are the prerequisites for integrating these links?
+💡 To benefit from this feature, your business must meet Google’s eligibility criteria.
+You must:
+Operate in one of the
+following industries
+:
+Beauty
+Automotive
+Education
+Healthcare
+Home Services
+Pet Services
+Professional Services
+Transportation
+Wellness
+Have your
+own online booking system
+or use a
+booking provider listed in
+Google’s official partner directory
+.
+Have
+dedicated booking pages
+for each business location.
+Complete
+Google’s request form
+to activate the feature and
+receive approval
+.
+How to integrate booking links in Partoo?
+Log into your Partoo account, go to the
+'Locations'
+tab, and select the location where you want to add a booking link.
+On the location’s edit page, scroll to the section
+'Describe your activity'
+and click on
+'Services & Bookings'
+Enter your general booking link in the
+'General Booking Link'
+field.
+Add the different services offered at the location. Default services are suggested based on the business category.
+(This step is optional if you only have a general link.)
+Enter the booking links for each service (if available). If a price and duration are listed on your booking tool, you must also fill in these fields in the Partoo interface.
+Click
+'Save'
+to confirm your changes.
+⏱ Please note: there is a delay between entering the links in Partoo and their publication on Google. On average, this takes around
+6 hours
+.
